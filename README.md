@@ -12,6 +12,7 @@ DiceFrame 可选本地模型的**受审核资产清单仓库**：只存模型目
 ```text
 catalog/index.json            # 目录入口：模型 id → 明细文件 + 状态（released/candidate）
 models/<id>/<version>.json    # loader 兼容的 catalog 分片（与主仓 load_catalog 同一契约）
+tts/<model_id>.json           # 离线 TTS 的下载源清单（只换源，不换 revision/哈希）
 licenses/LICENSES.md          # 许可证登记（允许再分发与归属声明）
 benchmarks/README.md          # 基准矩阵模板与已记录结果
 scripts/validate_catalog.py   # CI 校验：loader 规则 + index 一致性 + 状态规则
